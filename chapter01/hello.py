@@ -7,9 +7,11 @@
 # 5.快速运行程序： alt + r
 # 6.查看层级关系： ctrl + h
 # 7. ctrl + f查找  ctrl +R替换
-# \t  制表位 对齐功能
+# \t 一个制表位 对齐功能
 # \n 换行符
 # \\ 一个\
-# \ 一个
-print("hi python")
-print("hi python")
+# \"  一个"
+# \'  一个'
+# \r  一个回车
+print("\"hi python\"")
+print("hi, \npython")
