@@ -1,20 +1,135 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="35db65d0-3013-4a6f-86f1-feb720304da9" name="更改" comment="" />
+    <list default="true" id="35db65d0-3013-4a6f-86f1-feb720304da9" name="更改" comment="Update Python learning materials">
+      <change afterPath="$PROJECT_DIR$/chapter05_进制/02_bit_operator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter05_进制/03_homework.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/01_if_detail.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/02_if_1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/03_if_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/04_if_exercise01.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/05_if _exercise02.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/06_if_exercise03.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/07_if_exercise04.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/08_if_exercise05.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/09_if_3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/10_if_4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/11_elif_else_exercise.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/12_nested_if_example.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/13_nested_if_example2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/14_for_01.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/15_for_detail.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/16_for_else.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/17_for_exercise.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/18_while_01.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/19_while_else.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/20_while_exercise01.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/21_while_exercise02.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/22_while_exercise03.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/23_while_exercise04.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/24_while_exercise05.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/25_multiply_for.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/26_stars.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter06_程序控制结构/27_空心菱形.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6,
-  "fromUser": false
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Kedi-Xu&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Kedi-Xu/Hsp_Python.git&quot;,
+    &quot;accountId&quot;: &quot;0e873933-1aca-45f0-be1e-390606ed8dbe&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4615612924542767" />
+      <entry key="MS500" value="2.3609398791642944" />
+      <entry key="S2" value="3.3635951442578005" />
+      <entry key="S5" value="3.7178742292444644" />
+      <entry key="S10" value="3.8538553627061787" />
+      <entry key="S30" value="4.016694232789764" />
+      <entry key="S60" value="4.744744115559698" />
+      <entry key="M2" value="7.423575106784827" />
+      <entry key="M5" value="18.1932422138912" />
+      <entry key="M10" value="43.14817439467157" />
+      <entry key="M15" value="71.4743426989002" />
+      <entry key="M30" value="154.55272527397582" />
+      <entry key="H1" value="304.3458554449507" />
+      <entry key="H2" value="526.2431309944835" />
+      <entry key="H4" value="845.9915601350144" />
+      <entry key="D1" value="1961.8075863921556" />
+      <entry key="W1" value="2451.4883492385325" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="7.868190434161981E-83" />
+      <entry key="S5" value="1.4399583980777916E-33" />
+      <entry key="S10" value="3.7946783764606344E-17" />
+      <entry key="S30" value="3.3604052729632693E-6" />
+      <entry key="S60" value="0.0018331408219128369" />
+      <entry key="M2" value="0.04281519382080271" />
+      <entry key="M5" value="0.28355711128958094" />
+      <entry key="M10" value="0.5335977554965088" />
+      <entry key="M15" value="0.6707180032058491" />
+      <entry key="M30" value="1.019738280152322" />
+      <entry key="H1" value="1.8179624488057347" />
+      <entry key="H2" value="3.426784656078805" />
+      <entry key="H4" value="7.100791883020644" />
+      <entry key="D1" value="22.749607468198107" />
+      <entry key="W1" value="29.614436821065762" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.49479181329366184" />
+      <entry key="MS500" value="1.5084590385934296" />
+      <entry key="S2" value="2.969858050628045" />
+      <entry key="S5" value="3.5357307005557135" />
+      <entry key="S10" value="3.7580921674784973" />
+      <entry key="S30" value="3.9823340042242017" />
+      <entry key="S60" value="4.723167699779167" />
+      <entry key="M2" value="7.444492602678742" />
+      <entry key="M5" value="18.45326200086777" />
+      <entry key="M10" value="43.65377397535698" />
+      <entry key="M15" value="72.11382592225004" />
+      <entry key="M30" value="155.53857617308498" />
+      <entry key="H1" value="306.13125344229724" />
+      <entry key="H2" value="529.6428578054173" />
+      <entry key="H4" value="853.0719781405061" />
+      <entry key="D1" value="1984.5503395827996" />
+      <entry key="W1" value="2481.1015995287653" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NAvztWegDhDDUzf6XrY7fCf0wL" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -22,13 +137,91 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.01_arithmetic_opreator.executor": "Run",
+    "Python.01_binary.executor": "Run",
+    "Python.01_change_char.executor": "Run",
+    "Python.01_if_detail.executor": "Run",
+    "Python.02_arithmetic_exercise.executor": "Run",
+    "Python.02_bit_operator.executor": "Run",
+    "Python.02_if_1.executor": "Run",
+    "Python.02_quick_start.executor": "Run",
+    "Python.03_compare_operator.executor": "Run",
+    "Python.03_format_output.executor": "Run",
+    "Python.03_homework.executor": "Run",
+    "Python.03_if_2.executor": "Run",
+    "Python.04_abs_fuc.executor": "Run",
+    "Python.04_add_oper.executor": "Run",
+    "Python.04_bool_operator.executor": "Run",
+    "Python.04_if_exercise01.executor": "Run",
+    "Python.05_and_operator.executor": "Run",
+    "Python.05_if _exercise02.executor": "Run",
+    "Python.05_type_func.executor": "Run",
+    "Python.06_if_exercise03.executor": "Run",
+    "Python.06_int_detail.executor": "Run",
+    "Python.06_or_operator.executor": "Run",
+    "Python.07_float_detail.executor": "Run",
+    "Python.07_if_exercise04.executor": "Run",
+    "Python.07_not_operator.executor": "Run",
+    "Python.07_or_operator.executor": "Run",
+    "Python.08_assign_operator.executor": "Run",
+    "Python.08_bool_detail.executor": "Run",
+    "Python.08_if_exercise05.executor": "Run",
+    "Python.09_assign_class_exercise.executor": "Run",
+    "Python.09_if_3.executor": "Run",
+    "Python.09_str_detail.executor": "Run",
+    "Python.10_if_4.executor": "Run",
+    "Python.10_ternary_operator.executor": "Run",
+    "Python.11_elif_else_exercise.executor": "Run",
+    "Python.11_type_change.executor": "Run",
+    "Python.12_input_info.executor": "Run",
+    "Python.12_nested_if_example.executor": "Run",
+    "Python.12_type_force_change.executor": "Run",
+    "Python.13_nested_if_example2.executor": "Run",
+    "Python.13_type_change_detail.executor": "Run",
+    "Python.14_for_01.executor": "Run",
+    "Python.14_type_change_exercise.executor": "Run",
+    "Python.15_for_detail.executor": "Run",
+    "Python.16_for_else.executor": "Run",
+    "Python.17_for_exercise.executor": "Run",
+    "Python.18_while_01.executor": "Run",
+    "Python.19_while_else.executor": "Run",
+    "Python.20_while_exercise01.executor": "Run",
+    "Python.21_while_exercise02.executor": "Run",
+    "Python.22_while_exercise03.executor": "Run",
+    "Python.23_while_exercise04.executor": "Run",
+    "Python.24_while_exercise05.executor": "Run",
+    "Python.25_multiply_for.executor": "Run",
+    "Python.26_stars.executor": "Run",
+    "Python.27_空心菱形.executor": "Run",
+    "Python.comment.executor": "Run",
+    "Python.hello.executor": "Run",
+    "Python.homework01.executor": "Run",
+    "Python.homework02.executor": "Run",
+    "Python.homework03.executor": "Run",
+    "Python.homework04.executor": "Run",
+    "Python.var_example.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/Python_hsp/Hsp_python",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "fileTemplates"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Python_hsp\Hsp_python\chapter04_算术运算符" />
+      <recent name="D:\Python_hsp\Hsp_python\chapter02 pyhton语言概述" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -43,11 +236,117 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796702953268</updated>
-      <workItem from="1796702954286" duration="1000" />
+      <workItem from="1796702954286" duration="4752000" />
+      <workItem from="1796733921176" duration="7623000" />
+      <workItem from="1796777281426" duration="306000" />
+      <workItem from="1796777882623" duration="16089000" />
+      <workItem from="1796823816062" duration="1852000" />
+      <workItem from="1796865058454" duration="5486000" />
+      <workItem from="1796883609068" duration="397000" />
+      <workItem from="1796884022431" duration="8523000" />
+      <workItem from="1796908677373" duration="2640000" />
     </task>
+    <task id="LOCAL-00001" summary="首次提交">
+      <option name="closed" value="true" />
+      <created>1796703627955</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796703627955</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Update Python learning materials">
+      <option name="closed" value="true" />
+      <created>1796743549908</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796743549908</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="首次提交" />
+    <MESSAGE value="Update Python learning materials" />
+    <option name="LAST_COMMIT_MESSAGE" value="Update Python learning materials" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Hsp_python$13_type_change_detail.coverage" NAME="13_type_change_detail 覆盖结果" MODIFIED="1796779896982" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$09_if_3.coverage" NAME="09_if_3 覆盖结果" MODIFIED="1796884806353" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$20_while_exercise01.coverage" NAME="20_while_exercise01 覆盖结果" MODIFIED="1796890642097" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$09_assign_class_exercise.coverage" NAME="09_assign_class_exercise 覆盖结果" MODIFIED="1796804966238" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Hsp_python$19_while_else.coverage" NAME="19_while_else 覆盖结果" MODIFIED="1796890429200" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$08_assign_operator.coverage" NAME="08_assign_operator 覆盖结果" MODIFIED="1796804691109" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$05_if__exercise02.coverage" NAME="05_if _exercise02 覆盖结果" MODIFIED="1796872676884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$13_nested_if_example2.coverage" NAME="13_nested_if_example2 覆盖结果" MODIFIED="1796886297476" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$08_if_exercise05.coverage" NAME="08_if_exercise05 覆盖结果" MODIFIED="1796873228295" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$04_abs_fuc.coverage" NAME="04_abs_fuc 覆盖结果" MODIFIED="1796734214710" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter02 pyhton语言概述" />
+    <SUITE FILE_PATH="coverage/Hsp_python$22_while_exercise03.coverage" NAME="22_while_exercise03 覆盖结果" MODIFIED="1796890837327" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$02_if_1.coverage" NAME="02_if_1 覆盖结果" MODIFIED="1796872230643" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$10_if_4.coverage" NAME="10_if_4 覆盖结果" MODIFIED="1796884737594" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$12_nested_if_example.coverage" NAME="12_nested_if_example 覆盖结果" MODIFIED="1796885540331" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$24_while_exercise05.coverage" NAME="24_while_exercise05 覆盖结果" MODIFIED="1796891296902" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$07_or_operator.coverage" NAME="07_or_operator 覆盖结果" MODIFIED="1796799891218" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$11_type_change.coverage" NAME="11_type_change 覆盖结果" MODIFIED="1796779124640" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$var_example.coverage" NAME="var_example 覆盖结果" MODIFIED="1796735008627" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_Python$comment.coverage" NAME="comment 覆盖结果" MODIFIED="1796704522018" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter02 pyhton语言概述" />
+    <SUITE FILE_PATH="coverage/Hsp_python$08_bool_detail.coverage" NAME="08_bool_detail 覆盖结果" MODIFIED="1796742801162" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$homework03.coverage" NAME="homework03 覆盖结果" MODIFIED="1796780791446" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量/homework" />
+    <SUITE FILE_PATH="coverage/Hsp_python$10_ternary_operator.coverage" NAME="10_ternary_operator 覆盖结果" MODIFIED="1796805381671" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$26_stars.coverage" NAME="26_stars 覆盖结果" MODIFIED="1796909798718" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$09_str_detail.coverage" NAME="09_str_detail 覆盖结果" MODIFIED="1796778536768" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$homework04.coverage" NAME="homework04 覆盖结果" MODIFIED="1796781282188" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量/homework" />
+    <SUITE FILE_PATH="coverage/Hsp_Python$hello.coverage" NAME="hello 覆盖结果" MODIFIED="1796704046246" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter01" />
+    <SUITE FILE_PATH="coverage/Hsp_python$27_.coverage" NAME="27_空心菱形 覆盖结果" MODIFIED="1796911315631" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_Python$01_change_char.coverage" NAME="01_change_char 覆盖结果" MODIFIED="1796704289021" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter01" />
+    <SUITE FILE_PATH="coverage/Hsp_python$07_if_exercise04.coverage" NAME="07_if_exercise04 覆盖结果" MODIFIED="1796873034625" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$01_binary.coverage" NAME="01_binary 覆盖结果" MODIFIED="1796821165145" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter05_进制" />
+    <SUITE FILE_PATH="coverage/Hsp_python$05_type_func.coverage" NAME="05_type_func 覆盖结果" MODIFIED="1796737077751" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$homework02.coverage" NAME="homework02 覆盖结果" MODIFIED="1796780642990" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量/homework" />
+    <SUITE FILE_PATH="coverage/Hsp_python$03_homework.coverage" NAME="03_homework 覆盖结果" MODIFIED="1796867176745" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter05_进制" />
+    <SUITE FILE_PATH="coverage/Hsp_python$02_bit_operator.coverage" NAME="02_bit_operator 覆盖结果" MODIFIED="1796866324773" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter05_进制" />
+    <SUITE FILE_PATH="coverage/Hsp_python$07_float_detail.coverage" NAME="07_float_detail 覆盖结果" MODIFIED="1796742313467" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$01_arithmetic_opreator.coverage" NAME="01_arithmetic_opreator 覆盖结果" MODIFIED="1796785630720" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$05_and_operator.coverage" NAME="05_and_operator 覆盖结果" MODIFIED="1796799800681" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$14_for_01.coverage" NAME="14_for_01 覆盖结果" MODIFIED="1796887092879" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$21_while_exercise02.coverage" NAME="21_while_exercise02 覆盖结果" MODIFIED="1796890699338" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$12_input_info.coverage" NAME="12_input_info 覆盖结果" MODIFIED="1796810736231" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$01_if_detail.coverage" NAME="01_if_detail 覆盖结果" MODIFIED="1796871771058" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$12_type_force_change.coverage" NAME="12_type_force_change 覆盖结果" MODIFIED="1796779261691" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$03_if_2.coverage" NAME="03_if_2 覆盖结果" MODIFIED="1796872414797" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$11_elif_else_exercise.coverage" NAME="11_elif_else_exercise 覆盖结果" MODIFIED="1796885256328" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$07_not_operator.coverage" NAME="07_not_operator 覆盖结果" MODIFIED="1796800364466" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$23_while_exercise04.coverage" NAME="23_while_exercise04 覆盖结果" MODIFIED="1796891068828" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$15_for_detail.coverage" NAME="15_for_detail 覆盖结果" MODIFIED="1796887727814" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$03_format_output.coverage" NAME="03_format_output 覆盖结果" MODIFIED="1796736168839" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$03_compare_operator.coverage" NAME="03_compare_operator 覆盖结果" MODIFIED="1796786711399" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$04_add_oper.coverage" NAME="04_add_oper 覆盖结果" MODIFIED="1796736444370" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$04_bool_operator.coverage" NAME="04_bool_operator 覆盖结果" MODIFIED="1796799377566" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$04_if_exercise01.coverage" NAME="04_if_exercise01 覆盖结果" MODIFIED="1796872570344" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$25_multiply_for.coverage" NAME="25_multiply_for 覆盖结果" MODIFIED="1796891628358" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$17_for_exercise.coverage" NAME="17_for_exercise 覆盖结果" MODIFIED="1796888054946" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$homework01.coverage" NAME="homework01 覆盖结果" MODIFIED="1796780271518" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量/homework" />
+    <SUITE FILE_PATH="coverage/Hsp_python$14_type_change_exercise.coverage" NAME="14_type_change_exercise 覆盖结果" MODIFIED="1796780078755" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$06_if_exercise03.coverage" NAME="06_if_exercise03 覆盖结果" MODIFIED="1796872839428" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$06_int_detail.coverage" NAME="06_int_detail 覆盖结果" MODIFIED="1796741792532" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$16_for_else.coverage" NAME="16_for_else 覆盖结果" MODIFIED="1796887923296" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$02_arithmetic_exercise.coverage" NAME="02_arithmetic_exercise 覆盖结果" MODIFIED="1796786444436" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
+    <SUITE FILE_PATH="coverage/Hsp_python$18_while_01.coverage" NAME="18_while_01 覆盖结果" MODIFIED="1796889953687" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$02_quick_start.coverage" NAME="02_quick_start 覆盖结果" MODIFIED="1796735679592" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
+    <SUITE FILE_PATH="coverage/Hsp_python$06_or_operator.coverage" NAME="06_or_operator 覆盖结果" MODIFIED="1796800231474" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
   </component>
 </project>
