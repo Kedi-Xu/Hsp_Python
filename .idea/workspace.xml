@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="35db65d0-3013-4a6f-86f1-feb720304da9" name="更改" comment="Update Python learning materials">
-      <change afterPath="$PROJECT_DIR$/chapter07_函数/05_字符串和数值类型的传参机制分析.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chapter07_函数/06_recursion.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07_函数/07_recursion_exercise01.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07_函数/08_recursion_exercise02.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -38,61 +38,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000182720749606" />
-      <entry key="MS500" value="1.112812986426206" />
-      <entry key="S2" value="1.6450636992790233" />
-      <entry key="S5" value="2.8601819943757096" />
-      <entry key="S10" value="5.1564472461872155" />
-      <entry key="S30" value="9.981198311438462" />
-      <entry key="S60" value="12.460570224301712" />
-      <entry key="M2" value="14.94806070130274" />
-      <entry key="M5" value="24.968960702679052" />
-      <entry key="M10" value="48.89868316970867" />
-      <entry key="M15" value="69.32348105294952" />
-      <entry key="M30" value="104.89906949932119" />
-      <entry key="H1" value="138.2598868083327" />
-      <entry key="H2" value="241.7624977851671" />
-      <entry key="H4" value="580.0610001571379" />
-      <entry key="D1" value="2347.563417622401" />
-      <entry key="W1" value="3305.153859011724" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000143563" />
+      <entry key="S2" value="1.002555498664636" />
+      <entry key="S5" value="1.1820127407891075" />
+      <entry key="S10" value="2.270970697640851" />
+      <entry key="S30" value="8.240771604407062" />
+      <entry key="S60" value="13.636470781031285" />
+      <entry key="M2" value="20.751553189070986" />
+      <entry key="M5" value="39.060890862146366" />
+      <entry key="M10" value="66.27501013320467" />
+      <entry key="M15" value="89.76199486320037" />
+      <entry key="M30" value="135.37196313337085" />
+      <entry key="H1" value="179.63214083945903" />
+      <entry key="H2" value="286.6616184179931" />
+      <entry key="H4" value="622.3318073721275" />
+      <entry key="D1" value="2396.875946649593" />
+      <entry key="W1" value="3365.4035763314146" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="1.7288689476957048E-230" />
-      <entry key="S60" value="1.315029698011957E-115" />
-      <entry key="M2" value="3.66783571780217E-58" />
-      <entry key="M5" value="1.2734824480498388E-23" />
-      <entry key="M10" value="5.351216157285384E-12" />
-      <entry key="M15" value="4.639895853602715E-8" />
-      <entry key="M30" value="5.666180590999938E-4" />
-      <entry key="H1" value="0.08486072071192566" />
-      <entry key="H2" value="1.2153971342254497" />
-      <entry key="H4" value="5.42947316896436" />
-      <entry key="D1" value="29.091262350769505" />
-      <entry key="W1" value="42.17338701667489" />
+      <entry key="MS500" value="2.399984692431787E-97" />
+      <entry key="S2" value="6.99925986252836E-25" />
+      <entry key="S5" value="2.1778143101234296E-10" />
+      <entry key="S10" value="1.4757419524169642E-5" />
+      <entry key="S30" value="0.024528452034731956" />
+      <entry key="S60" value="0.15661561874452984" />
+      <entry key="M2" value="0.39574691248894167" />
+      <entry key="M5" value="0.6901873801876365" />
+      <entry key="M10" value="0.8307751682564342" />
+      <entry key="M15" value="0.8837356017662477" />
+      <entry key="M30" value="0.9405014903148048" />
+      <entry key="H1" value="1.043445478945069" />
+      <entry key="H2" value="2.118649903367996" />
+      <entry key="H4" value="6.236772999162714" />
+      <entry key="D1" value="29.922369691324192" />
+      <entry key="W1" value="43.13840606673945" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.737931277018663E-5" />
-      <entry key="MS500" value="0.20682586248884574" />
-      <entry key="S2" value="1.169304831827973" />
-      <entry key="S5" value="2.5262639988798155" />
-      <entry key="S10" value="4.8693369412040886" />
-      <entry key="S30" value="9.813277527977636" />
-      <entry key="S60" value="12.359616051921321" />
-      <entry key="M2" value="14.888651298306765" />
-      <entry key="M5" value="24.93285933201451" />
-      <entry key="M10" value="48.86828102920498" />
-      <entry key="M15" value="69.29645242363252" />
-      <entry key="M30" value="104.88030829137605" />
-      <entry key="H1" value="138.33236219103847" />
-      <entry key="H2" value="242.96720465027772" />
-      <entry key="H4" value="585.4776271759383" />
-      <entry key="D1" value="2376.646481767913" />
-      <entry key="W1" value="3347.3256331127245" />
+      <entry key="MS100" value="0.00146996752676862" />
+      <entry key="MS500" value="0.271307342972156" />
+      <entry key="S2" value="0.7232190587111006" />
+      <entry key="S5" value="1.0338387192383018" />
+      <entry key="S10" value="2.153955204764716" />
+      <entry key="S30" value="8.187111504028296" />
+      <entry key="S60" value="13.73871008767889" />
+      <entry key="M2" value="21.109919608487193" />
+      <entry key="M5" value="39.722876872332165" />
+      <entry key="M10" value="67.07927207631502" />
+      <entry key="M15" value="90.62053815826397" />
+      <entry key="M30" value="136.29249039642016" />
+      <entry key="H1" value="180.661998753931" />
+      <entry key="H2" value="288.7688529429282" />
+      <entry key="H4" value="628.5554414111317" />
+      <entry key="D1" value="2426.790042203408" />
+      <entry key="W1" value="3408.5403531832985" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -142,9 +142,11 @@
     "Python.07_if_exercise04.executor": "Run",
     "Python.07_not_operator.executor": "Run",
     "Python.07_or_operator.executor": "Run",
+    "Python.07_recursion_exercise01.executor": "Run",
     "Python.08_assign_operator.executor": "Run",
     "Python.08_bool_detail.executor": "Run",
     "Python.08_if_exercise05.executor": "Run",
+    "Python.08_recursion_exercise02.executor": "Run",
     "Python.09_assign_class_exercise.executor": "Run",
     "Python.09_if_3.executor": "Run",
     "Python.09_str_detail.executor": "Run",
@@ -241,7 +243,8 @@
       <workItem from="1796999146645" duration="3409000" />
       <workItem from="1797038067759" duration="4722000" />
       <workItem from="1797067669448" duration="3208000" />
-      <workItem from="1797160293021" duration="3557000" />
+      <workItem from="1797160293021" duration="3601000" />
+      <workItem from="1797255474287" duration="1119000" />
     </task>
     <task id="LOCAL-00001" summary="首次提交">
       <option name="closed" value="true" />
@@ -283,8 +286,8 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Hsp_python$13_type_change_detail.coverage" NAME="13_type_change_detail 覆盖结果" MODIFIED="1796779896982" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
-    <SUITE FILE_PATH="coverage/Hsp_python$09_if_3.coverage" NAME="09_if_3 覆盖结果" MODIFIED="1796884806353" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$05_.coverage" NAME="05_字符串和数值类型的传参机制分析 覆盖结果" MODIFIED="1797164555606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter07_函数" />
+    <SUITE FILE_PATH="coverage/Hsp_python$09_if_3.coverage" NAME="09_if_3 覆盖结果" MODIFIED="1796884806353" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$20_while_exercise01.coverage" NAME="20_while_exercise01 覆盖结果" MODIFIED="1796890642097" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$09_assign_class_exercise.coverage" NAME="09_assign_class_exercise 覆盖结果" MODIFIED="1796804966238" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Hsp_python$19_while_else.coverage" NAME="19_while_else 覆盖结果" MODIFIED="1796890429200" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
@@ -293,6 +296,7 @@
     <SUITE FILE_PATH="coverage/Hsp_python$13_nested_if_example2.coverage" NAME="13_nested_if_example2 覆盖结果" MODIFIED="1796886297476" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$08_if_exercise05.coverage" NAME="08_if_exercise05 覆盖结果" MODIFIED="1796873228295" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$04_abs_fuc.coverage" NAME="04_abs_fuc 覆盖结果" MODIFIED="1796734214710" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter02 pyhton语言概述" />
+    <SUITE FILE_PATH="coverage/Hsp_python$07_recursion_exercise01.coverage" NAME="07_recursion_exercise01 覆盖结果" MODIFIED="1797256264358" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter07_函数" />
     <SUITE FILE_PATH="coverage/Hsp_python$22_while_exercise03.coverage" NAME="22_while_exercise03 覆盖结果" MODIFIED="1796890837327" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$02_if_1.coverage" NAME="02_if_1 覆盖结果" MODIFIED="1796872230643" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$27_stu_score.coverage" NAME="27_stu_score 覆盖结果" MODIFIED="1796999341849" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
@@ -306,7 +310,7 @@
     <SUITE FILE_PATH="coverage/Hsp_python$24_while_exercise05.coverage" NAME="24_while_exercise05 覆盖结果" MODIFIED="1796891296902" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$07_or_operator.coverage" NAME="07_or_operator 覆盖结果" MODIFIED="1796799891218" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter04_算术运算符" />
     <SUITE FILE_PATH="coverage/Hsp_python$f2.coverage" NAME="f2 覆盖结果" MODIFIED="1797089790735" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter07_函数" />
-    <SUITE FILE_PATH="coverage/Hsp_python$06_recursion.coverage" NAME="06_recursion 覆盖结果" MODIFIED="1797165510528" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter07_函数" />
+    <SUITE FILE_PATH="coverage/Hsp_python$06_recursion.coverage" NAME="06_recursion 覆盖结果" MODIFIED="1797255579955" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter07_函数" />
     <SUITE FILE_PATH="coverage/Hsp_python$11_type_change.coverage" NAME="11_type_change 覆盖结果" MODIFIED="1796779124640" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
     <SUITE FILE_PATH="coverage/Hsp_python$var_example.coverage" NAME="var_example 覆盖结果" MODIFIED="1796735008627" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量" />
     <SUITE FILE_PATH="coverage/Hsp_python$02_functions.coverage" NAME="02_functions 覆盖结果" MODIFIED="1797039588509" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter07_函数" />
@@ -320,6 +324,7 @@
     <SUITE FILE_PATH="coverage/Hsp_python$homework04.coverage" NAME="homework04 覆盖结果" MODIFIED="1796781282188" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter03变量/homework" />
     <SUITE FILE_PATH="coverage/Hsp_Python$hello.coverage" NAME="hello 覆盖结果" MODIFIED="1796704046246" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter01" />
     <SUITE FILE_PATH="coverage/Hsp_python$27_.coverage" NAME="27_空心菱形 覆盖结果" MODIFIED="1796911320383" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
+    <SUITE FILE_PATH="coverage/Hsp_python$08_recursion_exercise02.coverage" NAME="08_recursion_exercise02 覆盖结果" MODIFIED="1797256592098" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter07_函数" />
     <SUITE FILE_PATH="coverage/Hsp_Python$01_change_char.coverage" NAME="01_change_char 覆盖结果" MODIFIED="1796704289021" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter01" />
     <SUITE FILE_PATH="coverage/Hsp_python$07_if_exercise04.coverage" NAME="07_if_exercise04 覆盖结果" MODIFIED="1796873034625" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06_程序控制结构" />
     <SUITE FILE_PATH="coverage/Hsp_python$01_binary.coverage" NAME="01_binary 覆盖结果" MODIFIED="1796821165145" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter05_进制" />
